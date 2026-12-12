@@ -15,7 +15,7 @@ interface WeeklyBriefsHomeProps {
   studentName: string;
 }
 
-const STUDY_IMAGE_SRC = '/src/assets/images/editorial_economics_study_1797079246739.jpg';
+const STUDY_IMAGE_SRC = './src/assets/images/editorial_economics_study_1797079246739.jpg';
 
 export const WeeklyBriefsHome: React.FC<WeeklyBriefsHomeProps> = ({
   summaries,
