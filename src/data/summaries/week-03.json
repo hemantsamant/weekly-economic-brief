@@ -1,0 +1,21 @@
+{
+  "id": "week-03",
+  "weekNumber": 3,
+  "dateRange": "2 Nov – 8 Nov 2026",
+  "publishedDate": "2026-11-08",
+  "edexcelTheme": "Theme 3",
+  "title": "Water Utility Regulation, Natural Monopoly Failure, and Public Ownership Debates",
+  "summary": "Ofwat's latest price review sparked cross-party scrutiny after major regional water companies requested steep bill increases to fund sewage infrastructure upgrades while servicing heavy debt loads accumulated under private equity ownership. Campaigners and several MPs renewed calls for partial or full renationalisation, arguing that essential natural monopolies face perverse incentives when financialised.\n\nThis case maps directly onto Edexcel Theme 3 market structure and regulation. Because water distribution exhibits falling long-run average costs over the entire market demand curve, competition in the market is inefficient. Yet RPI-X / CPIH price capping and rate-of-return regulation struggle with asymmetric information and regulatory capture—forcing policymakers to weigh principal-agent failures in private monopolies against X-inefficiency risks in state enterprises.",
+  "economicsTopics": [
+    "Natural monopoly and economies of scale",
+    "Price capping and regulatory capture",
+    "Privatisation vs nationalisation",
+    "Principal-agent problem in corporate governance"
+  ],
+  "politicsIntersection": "Accountability of independent regulators (Ofwat), public anger over utility bills, and ideological divides over state ownership.",
+  "evaluationPrompts": [
+    "Assess whether stricter ring-fencing and higher fines can correct private monopoly behaviour better than public ownership.",
+    "How does asymmetric information limit a regulator's ability to set an efficient price cap?"
+  ],
+  "readingTimeMinutes": 6
+}

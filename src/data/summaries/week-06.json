@@ -1,0 +1,21 @@
+{
+  "id": "week-06",
+  "weekNumber": 6,
+  "dateRange": "23 Nov – 29 Nov 2026",
+  "publishedDate": "2026-11-29",
+  "edexcelTheme": "Theme 1",
+  "title": "Planning Reform, Housing Supply Elasticity, and Intergenerational Political Divides",
+  "summary": "Parliament debated a sweeping overhaul of local planning rules aimed at releasing low-quality greenbelt land near commuter rail stations for high-density housing. Economists almost universally attribute the UK's decades-long surge in price-to-earnings ratios to chronically low price elasticity of housing supply (PES), compounded by low interest rates over the 2010s and population growth.\n\nYet housing policy remains famously deadlocked in local politics. Homeowners—who disproportionately vote in local and general elections—face concentrated incentives to oppose nearby development (NIMBYism), whereas prospective first-time buyers are geographically dispersed. This illustrates Mancur Olson's logic of collective action and explains why demand-side subsidies like stamp duty cuts frequently capitalise into higher house prices rather than expanding affordability.",
+  "economicsTopics": [
+    "Price elasticity of supply in housing markets",
+    "Demand-side vs supply-side housing interventions",
+    "Market failure and geographical immobility of labour",
+    "Government failure and political incentives"
+  ],
+  "politicsIntersection": "Local vs central planning powers, voter demographics, and intergenerational wealth inequality.",
+  "evaluationPrompts": [
+    "Why do demand-side subsidies for first-time buyers often worsen housing affordability in the long run?",
+    "Evaluate how centralised planning targets might clash with local democratic accountability."
+  ],
+  "readingTimeMinutes": 6
+}

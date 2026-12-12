@@ -1,0 +1,21 @@
+{
+  "id": "week-01",
+  "weekNumber": 1,
+  "dateRange": "19 Oct – 25 Oct 2026",
+  "publishedDate": "2026-10-25",
+  "edexcelTheme": "Theme 1",
+  "title": "Carbon Border Adjustments, Energy Pricing, and Net Zero Politics",
+  "summary": "Parliamentary debate intensified this week over how the UK's Carbon Border Adjustment Mechanism (CBAM) will interact with industrial electricity costs ahead of its 2027 implementation. Energy-intensive manufacturers in steel and ceramics argued that unilateral carbon pricing risks deindustrialisation and carbon leakage unless paired with targeted green subsidies or border tariffs.\n\nFrom a political-economy perspective, ministers face a classic trilemma between meeting legally binding net-zero targets, shielding households from regressive energy bills, and maintaining fiscal credibility before the Office for Budget Responsibility. In Edexcel Theme 1 terms, the dispute illustrates why pricing negative production externalities rarely matches textbook Pigouvian equilibrium when lobbying power, regional employment, and international competitiveness intervene.",
+  "economicsTopics": [
+    "Negative externalities of production",
+    "Carbon taxes vs tradable pollution permits",
+    "Government failure and unintended consequences",
+    "Price elasticity of demand for energy"
+  ],
+  "politicsIntersection": "Green industrial policy, distributional conflict between regions, and international trade friction with the EU and US.",
+  "evaluationPrompts": [
+    "To what extent does a carbon border tax solve carbon leakage without causing retaliatory protectionism?",
+    "Compare the equity and efficiency trade-offs between subsidising clean energy versus taxing carbon emissions."
+  ],
+  "readingTimeMinutes": 6
+}

@@ -1,0 +1,21 @@
+{
+  "id": "week-04",
+  "weekNumber": 4,
+  "dateRange": "9 Nov – 15 Nov 2026",
+  "publishedDate": "2026-11-15",
+  "edexcelTheme": "Theme 3",
+  "title": "Minimum Wage Uprating, AI Adoption, and UK Labour Market Polarisation",
+  "summary": "New ONS labour market figures revealed that while nominal wage growth cooled gradually, hospitality and retail employers accelerated automation and self-service investment following successive increases in the National Living Wage. Simultaneously, graduate recruitment data showed entry-level analytical roles shifting toward candidates skilled in supervising generative software workflows.\n\nIn microeconomic labour theory, a higher statutory wage floor in a competitive market risks classical unemployment above equilibrium, yet in monopsonistic local labour markets it can raise both pay and employment. Politically, raising the minimum wage remains one of the few policies commanding broad voter support, even as policymakers debate whether regional variations or stronger collective bargaining would better address productivity stagnation.",
+  "economicsTopics": [
+    "National minimum wage and monopsony power",
+    "Derived demand for labour",
+    "Capital-labour substitution and elasticity of demand",
+    "Wage differentials and human capital"
+  ],
+  "politicsIntersection": "Low Pay Commission independence, trade union legislation, and the political salience of living standards.",
+  "evaluationPrompts": [
+    "Under what market conditions can a minimum wage increase fail to reduce employment?",
+    "Evaluate the likely short-run versus long-run impact of AI on UK labour productivity and income inequality."
+  ],
+  "readingTimeMinutes": 5
+}

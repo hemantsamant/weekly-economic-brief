@@ -1,0 +1,6 @@
+{
+  "name": "Economics Weekly Learning Journal",
+  "description": "A-Level Edexcel Economics & Politics weekly briefing journal, student reflection workspace, parent commentary log, and university 2027 readiness tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

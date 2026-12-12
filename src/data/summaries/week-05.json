@@ -1,0 +1,21 @@
+{
+  "id": "week-05",
+  "weekNumber": 5,
+  "dateRange": "16 Nov – 22 Nov 2026",
+  "publishedDate": "2026-11-22",
+  "edexcelTheme": "Theme 4",
+  "title": "Semiconductor Subsidies, Friend-Shoring, and the Return of Strategic Trade Policy",
+  "summary": "Trade ministers from the G7 met to coordinate critical mineral supply chains and rules on state-backed semiconductor manufacturing subsidies, amid widening tariff disputes over electric vehicles and clean technology. Rather than pursuing multilateral tariff liberalisation through the WTO, major economies are increasingly deploying industrial policy to ring-fence strategic technologies.\n\nFor Theme 4 students, this marks a profound shift away from pure David Ricardo comparative advantage toward strategic trade theory and national security economics. Political scientists note that economic interdependence—once assumed to foster peace and mutual restraint—is now frequently weaponised through export controls, forcing medium-sized open economies like the UK to balance US alignment with European regulatory integration.",
+  "economicsTopics": [
+    "Comparative advantage vs strategic trade policy",
+    "Tariffs, subsidies, and trade diversion",
+    "Globalisation and supply chain resilience",
+    "Role and limits of the World Trade Organisation"
+  ],
+  "politicsIntersection": "Geoeconomics, national security exceptions in trade law, and UK post-Brexit trade alignment choices.",
+  "evaluationPrompts": [
+    "To what extent do security concerns justify abandoning the efficiency gains of free trade?",
+    "Evaluate the risks of subsidy races between large trading blocs for smaller economies."
+  ],
+  "readingTimeMinutes": 7
+}

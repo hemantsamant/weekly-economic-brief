@@ -1,0 +1,21 @@
+{
+  "id": "week-07",
+  "weekNumber": 7,
+  "dateRange": "30 Nov – 6 Dec 2026",
+  "publishedDate": "2026-12-06",
+  "edexcelTheme": "Theme 4",
+  "title": "Sovereign Debt Distress in Emerging Markets and IMF Reform Pressures",
+  "summary": "Finance ministers from developing economies urged G20 creditors to accelerate debt restructuring under the Common Framework after rising US dollar borrowing costs pushed several African and South Asian nations toward liquidity crises. Unlike 1990s debt talks dominated by Paris Club bilateral governments, today's creditor landscape is fragmented across Chinese policy banks and private bondholders.\n\nIn Edexcel Theme 4, sovereign debt overhangs constrain development by diverting tax revenues from education and health into interest payments, triggering currency depreciation and imported inflation. Politically, IMF conditionality—such as removing fuel subsidies or tightening fiscal deficits—frequently triggers domestic unrest, raising sharp questions about voting weight reform inside Bretton Woods institutions.",
+  "economicsTopics": [
+    "Constraints on economic growth and development",
+    "External debt servicing and exchange rate crises",
+    "Role of the IMF and World Bank",
+    "Capital flight and macroeconomic stability"
+  ],
+  "politicsIntersection": "Global South representation in IMF governance, creditor geopolitics, and domestic legitimacy under austerity.",
+  "evaluationPrompts": [
+    "Evaluate the effectiveness of IMF structural adjustment conditions in restoring long-term sustainable growth.",
+    "Why is coordinated debt relief harder to achieve today than during the HIPC initiative?"
+  ],
+  "readingTimeMinutes": 6
+}

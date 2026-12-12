@@ -1,0 +1,21 @@
+{
+  "id": "week-02",
+  "weekNumber": 2,
+  "dateRange": "26 Oct – 1 Nov 2026",
+  "publishedDate": "2026-11-01",
+  "edexcelTheme": "Theme 2",
+  "title": "The Autumn Fiscal Statement: Public Investment Rules vs Bond Market Discipline",
+  "summary": "Following the Chancellor's Autumn Statement, gilt yields moved sharply as fixed-income investors digested higher capital expenditure alongside modest tax threshold freezes. By redefining public sector net financial liabilities to carve out productive infrastructure investment, the Treasury sought breathing room for rail, grid, and hospital capital spending without breaching day-to-day balanced budget rules.\n\nPolitically, the fiscal framework exposed enduring tensions between short-term electoral incentives and institutional credibility. Treasury Select Committee hearings questioned whether fiscal rules genuinely anchor expectations or invite creative accounting, echoing debates in political economy about how independent institutions like the OBR constrain democratically elected governments.",
+  "economicsTopics": [
+    "Fiscal policy and budget deficits",
+    "Crowding out vs crowding in",
+    "Aggregate demand and the Keynesian multiplier",
+    "Supply-side investment in infrastructure"
+  ],
+  "politicsIntersection": "Treasury Select Committee scrutiny, fiscal rules as political commitment devices, and gilt market veto power.",
+  "evaluationPrompts": [
+    "Evaluate whether borrowing strictly for capital investment is always sustainable in a high-interest-rate environment.",
+    "Does an independent fiscal watchdog strengthen democratic accountability or overly narrow policy choices?"
+  ],
+  "readingTimeMinutes": 7
+}
